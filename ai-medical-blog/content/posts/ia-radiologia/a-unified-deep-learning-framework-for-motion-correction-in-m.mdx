@@ -1,0 +1,25 @@
+---
+title: "A Unified Deep Learning Framework for Motion Correction in Medical Imaging."
+description: "Deep learning has shown significant value in medical image registration for motion correction. However, current techniques are either limited by the type and range of motion they can handle or require iterative inference and/or retraining for new ima..."
+date: "2026-01-01"
+category: "ia-radiologia"
+pubmedId: "43105996"
+author: "Jian Wang, Razieh Faghihpirayesh, Danny Joca et al."
+tags: ["Deep learning", "deformable registration", "equivariant neural network", "medical image registration", "motion correction"]
+---
+
+## Resumen
+
+Deep learning has shown significant value in medical image registration for motion correction. However, current techniques are either limited by the type and range of motion they can handle or require iterative inference and/or retraining for new imaging data. To address these limitations, we introduce UniMo, a Unified Motion Correction framework that leverages deep neural networks to correct for various types of motion in medical imaging. UniMo exploits an alternating optimization scheme for a unified loss function to train an integrated model of 1) an equivariant neural network for global rigid motion correction and 2) an encoder-decoder network to correct local deformations. To this end, it features a geometric deformation augmenter that 1) enhances the robustness of global motion correction by addressing any local deformations, whether they are caused by non-rigid motion or geometric distortions, and 2) generates augmented data to improve the training process. UniMo is a hybrid model that uses both image intensities and shapes to achieve robust performance amid image appearance variations; therefore, it generalizes well to various medical imaging modalities without a need for network retraining. We trained and tested UniMo to track motion in fetal magnetic resonance imaging, which is a very challenging application due to 1) the presence of both large rigid and non-rigid motion, and 2) large variations in image appearance. Then we tested the trained model, without retraining, on various image modalities from three public datasets, including MedMNIST, lung CT, and BraTS. The results show that UniMo surpassed existing motion correction methods in terms of accuracy; notably, it enabled one-time training on a single modality while maintaining high stability and adaptability for inference across multiple unseen imaging datasets. By offering a unified solution to motion correction, UniMo marks a significant advantage in challenging applications with a mixture of bulk motion and local deformations. The code is available at: https://github.com/IntelligentImaging/UNIMO.
+
+## Información del artículo
+
+- **Revista:** IEEE access : practical innovations, open solutions
+- **Fecha de publicación:** 2026-01-01
+- **Autores:** Jian Wang, Razieh Faghihpirayesh, Danny Joca, Polina Golland, Ali Gholipour
+- **DOI:** [10.1109/access.2026.3744244](https://doi.org/10.1109/access.2026.3744244)
+- **PubMed ID:** [43105996](https://pubmed.ncbi.nlm.nih.gov/43105996/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105996/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).

@@ -1,0 +1,25 @@
+---
+title: "AutoMiSeg: Automatic Medical Image Segmentation via Test-Time Adaptation of Foundation Models."
+description: "Medical image segmentation is vital for clinical diagnosis, yet current deep learning methods often demand extensive expert effort, i.e., either through annotating large training datasets or providing prompts at inference time for each new case. This..."
+date: "2026-01-01"
+category: "ia-radiologia"
+pubmedId: "43105698"
+author: "Xingjian Li, Qifeng Wu, Adithya S Ubaradka et al."
+tags: []
+---
+
+## Resumen
+
+Medical image segmentation is vital for clinical diagnosis, yet current deep learning methods often demand extensive expert effort, i.e., either through annotating large training datasets or providing prompts at inference time for each new case. This paper introduces a zero-shot and automatic segmentation pipeline that combines off-the-shelf vision-language and segmentation foundation models. Given a medical image and a task definition (e.g., "segment the optic disc in an eye fundus image"), our method uses a grounding model to generate an initial bounding box, followed by a visual prompt boosting module that enhances the prompts, which are then processed by a promptable segmentation model to produce the final mask. To address the challenges of domain gap and result verification, we introduce a test-time adaptation framework featuring a set of learnable adaptors that align the medical inputs with foundation model representations. Its hyperparameters are optimized via Bayesian Optimization, guided by a proxy validation model without requiring ground-truth labels. Our pipeline offers an annotation-efficient and scalable solution for zero-shot medical image segmentation across diverse tasks. Our pipeline is evaluated on seven diverse medical imaging datasets and shows promising results. By proper decomposition and test-time adaptation, our fully automatic pipeline not only substantially surpasses the previously best-performing method, yielding a 69% relative improvement in accuracy (Dice Score from 42.53 to 72.02), but also performs competitively with weakly-prompted interactive foundation models.
+
+## Información del artículo
+
+- **Revista:** BMVC : proceedings of the British Machine Vision Conference. British Machine Vision Conference
+- **Fecha de publicación:** 2026-01-01
+- **Autores:** Xingjian Li, Qifeng Wu, Adithya S Ubaradka, Colleen Que, Emma B Li
+- **DOI:** [10.5244/c.40.182](https://doi.org/10.5244/c.40.182)
+- **PubMed ID:** [43105698](https://pubmed.ncbi.nlm.nih.gov/43105698/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105698/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
