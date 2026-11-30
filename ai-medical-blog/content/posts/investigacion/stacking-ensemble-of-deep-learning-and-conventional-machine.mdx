@@ -1,0 +1,25 @@
+---
+title: "Stacking ensemble of deep learning and conventional machine learning models for early detection of meningitis in the ICU."
+description: "Meningitis is an inflammatory condition affecting the meninges, which may lead to neurological injury and death. The symptoms are similar to other severe diseases. It can take up to 48 hours for cerebrospinal fluid culture to confirm ..."
+date: "2026-12-01"
+category: "investigacion"
+pubmedId: "43107339"
+author: "Han Ouyang, Ayush Singhal, Jesse Hamilton et al."
+tags: ["Critical care database", "Electronic health record", "Ensemble learning", "Imbalanced classification", "Intensive care unit"]
+---
+
+## Resumen
+
+**BACKGROUND:** Meningitis is an inflammatory condition affecting the meninges, which may lead to neurological injury and death. The symptoms are similar to other severe diseases. It can take up to 48 hours for cerebrospinal fluid culture to confirm a diagnosis of meningitis. Furthermore, meningitis is a rare disease in terms of low prevalence in the USA, which increases the difficulty for early detection. However, advancement of machine learning with electronic health records has provided researchers and clinicians an innovative approach of detecting meningitis in the settings of intensive care unit and emergency room. **METHODS:** 214 meningitis patients (International Classification of Diseases, 9th Revision: 322.x) and 46,303 non-meningitis patients were identified from the Medical Information Mart for Intensive Care III v1.4 dataset with a positive-negative cases ratio of 1 &#x2236; 216. After temporal filtering, 5580 samples with 6970 International Classification of Diseases, 9th Revision and demographic variables were extracted. We trained three base classifiers, namely random forest, Light Gradient Boosting Machine (LightGBM), and a deep neural network (DNN) with cost-sensitive class weighting, and the outputs were aggregated by a logistic regression meta-learner. The performance of the ensemble classifier was evaluated on three different datasets including a balanced internal test set (n&#x202f;=&#x202f;68), an imbalanced internal test set (n&#x202f;=&#x202f;7382), and an external electronic intensive care unit (eICU) cohort (n&#x202f;=&#x202f;27,156), as well as measured through DeLong tests and SHapley Additive exPlanations. **RESULTS:** In the balanced test set, the ensemble model yielded an area under the receiver operating characteristic curve (AUC) of 0.9424 (95% confidence interval: 0.8840-0.9870) with a sensitivity of 0.8514. The AUC of the imbalanced test set (n&#x202f;=&#x202f;7382) was 0.9305, with a negative predictive value of 0.9993. The stacking ensemble provided statistically significant AUC superiority over both LightGBM (p&#x202f;=&#x202f;0.0002) and DNN (p&#x202f;=&#x202f;0.0010) via DeLong tests. The AUC of the external eICU cohort (n&#x202f;=&#x202f;27,156) was 0.6855 with a sensitivity of 0.8455. **CONCLUSIONS:** The stacking ensemble combining random forest, LightGBM, and DNN performed well on internal test sets, exhibiting a negative predictive value greater than 99.9% even with substantial class imbalance (positive: negative&#x202f;=&#x202f;1:218). While performance was lower on the external eICU cohort compared to the internal test sets, sensitivity remained robust in heavily imbalanced setting. Therefore, the stacking ensemble may serve as a rule-out screening option for emergency rooms and intensive care units after additional prospective multi-site validation studies for its efficacy in real-world.
+
+## Información del artículo
+
+- **Revista:** Infectious medicine
+- **Fecha de publicación:** 2026-12-01
+- **Autores:** Han Ouyang, Ayush Singhal, Jesse Hamilton, Saeed Amal
+- **DOI:** [10.1016/j.imj.2026.100296](https://doi.org/10.1016/j.imj.2026.100296)
+- **PubMed ID:** [43107339](https://pubmed.ncbi.nlm.nih.gov/43107339/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43107339/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
