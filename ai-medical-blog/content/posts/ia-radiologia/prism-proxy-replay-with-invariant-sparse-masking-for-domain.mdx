@@ -1,0 +1,25 @@
+---
+title: "PRISM: Proxy Replay with Invariant Sparse Masking for Domain-Incremental Continual Segmentation."
+description: "Healthcare applications of image segmentation models require adapting the models to domain shifts, provoked by variations in imaging protocols and patient populations, while respecting privacy protection measures that restrict data exchange and reten..."
+date: "2026-11-20"
+category: "ia-radiologia"
+pubmedId: "43111141"
+author: "Simon Johannes Joham, Mateusz Kozinski, Arnela Hadzic et al."
+tags: ["Continual learning", "Domain shift", "Feature replay", "Model deployment", "Segmentation"]
+---
+
+## Resumen
+
+Healthcare applications of image segmentation models require adapting the models to domain shifts, provoked by variations in imaging protocols and patient populations, while respecting privacy protection measures that restrict data exchange and retention at healthcare institutions. Domain-incremental Continual Learning (DICL) methods promise to satisfy these requirements by adapting a deep neural network to a series of domains in a sequence of learning steps. Unfortunately, a DICL method combining high performance with privacy protection remains elusive. To address this gap, we propose Proxy Replay with Invariant Sparse Masking (PRISM), a new DICL image segmentation approach. PRISM is based on feature replay: It prevents forgetting past domains by retaining feature maps produced by the model for past-domain images and re-injecting them into training at subsequent learning steps. However, PRISM is superior to existing feature replay approaches in three key aspects: First, PRISM is fully compatible with the U-Net and its skip connections. Second, PRISM offers enhanced privacy protection by discarding past-domain ground truth annotations and substantially reducing the recoverability of sensitive information from retained feature maps through an innovative use of dropout. Third, while feature replay methods suffer from limited plasticity due to their frozen encoder, PRISM enhances plasticity by integrating domain generalization methods. In a rigorous 5-fold cross-validation across 13 public MRI datasets and three domain shift scenarios (anatomical variation, differing imaging protocols and field-of-view changes), PRISM substantially outperforms previous privacy-protecting methods, and shows a small performance gap to methods that do not protect privacy. Source code accompanying this manuscript is available at https://github.com/imigraz/PRISM.
+
+## Información del artículo
+
+- **Revista:** Medical image analysis
+- **Fecha de publicación:** 2026-11-20
+- **Autores:** Simon Johannes Joham, Mateusz Kozinski, Arnela Hadzic, Franz Thaler, Martin Urschler
+- **DOI:** [10.1016/j.media.2026.104404](https://doi.org/10.1016/j.media.2026.104404)
+- **PubMed ID:** [43111141](https://pubmed.ncbi.nlm.nih.gov/43111141/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43111141/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
