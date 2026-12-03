@@ -1,0 +1,25 @@
+---
+title: "Local Large Language Models with Clinical Guardrails and Automated Factuality Auditing for MRI-Derived Body Composition Reporting."
+description: "Large language models (LLMs) can turn MRI body-composition measurements into reports, but they can state values that were not measured. We tested whether guardrails, an automated factuality audit, and correlation-guided prompting change the numerical..."
+date: "2026-12-02"
+category: "ia-radiologia"
+pubmedId: "43127149"
+author: "Arvind Channarayapatna Srinivasa, Bhanu Prakash K N, Shamshekhar S Patil et al."
+tags: ["Body composition MRI", "Cardiometabolic risk", "Correlation-guided prompting", "Deep learning segmentation", "Factuality evaluation"]
+---
+
+## Resumen
+
+Large language models (LLMs) can turn MRI body-composition measurements into reports, but they can state values that were not measured. We tested whether guardrails, an automated factuality audit, and correlation-guided prompting change the numerical fidelity and reader-rated quality of reports from local models. We studied 168 community-dwelling older adults (mean age 68; 69% female) with abdominal and thigh MRI. A deep-learning model segmented fat and muscle. We combined the segmented volumes with dual-energy X-ray absorptiometry (DEXA) and clinical data. The guardrails told the model to use only the supplied values and not to invent numbers. Within each of four sarcopenia-obesity phenotypes, we identified the strongest feature correlations and added them to the prompt (correlation-guided prompting, CGP). We scored four open-weight models (LLaMA&#xa0;3, Mistral, Phi-3, Qwen2.5) with an unsupported-numeric-claim rate in 40 subjects per region. Readers rated the reports in two blinded studies. Segmentation Dice was 0.978. With guardrails, three of four models kept the unsupported-numeric-claim rate below 2 % . Model size did not predict fidelity. Symbolic (tertile) encoding with deterministic value re-insertion lowered the pooled rate to 2.2 % . In the first reader study (10 clinicians, 20 non-clinicians), CGP did not change fidelity and raised ratings over data-only prompts. The gain was larger for non-clinicians. In the second study (3 clinicians, 8 non-clinicians), CGP, a fixed clinical-context prompt, and the symbolic prompt received similar ratings (Friedman p = 0.14 ). Guardrails reduced unsupported numbers, and the audit supported model selection. Local LLMs with guardrails and an automated audit produced faithful body-composition reports offline.
+
+## Información del artículo
+
+- **Revista:** Journal of imaging informatics in medicine
+- **Fecha de publicación:** 2026-12-02
+- **Autores:** Arvind Channarayapatna Srinivasa, Bhanu Prakash K N, Shamshekhar S Patil, Sai Sriya Poluri, Jordan Sim Zheng Ting
+- **DOI:** [10.1007/s10278-026-02562-2](https://doi.org/10.1007/s10278-026-02562-2)
+- **PubMed ID:** [43127149](https://pubmed.ncbi.nlm.nih.gov/43127149/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43127149/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
