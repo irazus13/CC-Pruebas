@@ -1,0 +1,25 @@
+---
+title: "Diagnosing source-nested label confounding in pooled biological data."
+description: "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational ..."
+date: "2026-11-25"
+category: "ia-radiologia"
+pubmedId: "43134347"
+author: "Robert Schuler, Carol Schuler"
+tags: []
+---
+
+## Resumen
+
+Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, including genetic background and acquisition protocol, and each typically examines only one or a few conditions, such as a gene mutation, a disease, or a treatment. A model that learns to recognize where a sample came from can then predict what it is without learning the biology. Accuracy and other metrics may suggest strong performance, and the model's errors can masquerade as biological insight. We demonstrate this with deep-learning classifiers trained on thousands of pooled micro-CT scans of mouse skulls. Landmark-based shape analysis shows the same pattern, indicating that the problem is inherent to how the data were collected and combined rather than to any particular method. We call this hazard source-nested label confounding. Changing the model alone cannot resolve it, because where labels are nested within sources, the data cannot show whether a prediction reflects the biology or the source. Instead, we recommend six diagnostic checks as an audit that requires only provenance metadata and model predictions. Together, these checks show when apparent performance reflects a sample's source and how much remains once the source is held fixed. The same nesting of labels within sites, cohorts, or batches can arise in other pooled data, such as radiographs, multi-site neuroimaging, and genomics. Beyond diagnosis, we encourage curators of pooled collections to publish provenance summary tables alongside their data, making source-label overlap visible before further analysis.
+
+## Información del artículo
+
+- **Revista:** ArXiv
+- **Fecha de publicación:** 2026-11-25
+- **Autores:** Robert Schuler, Carol Schuler
+
+- **PubMed ID:** [43134347](https://pubmed.ncbi.nlm.nih.gov/43134347/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43134347/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
