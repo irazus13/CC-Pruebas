@@ -1,0 +1,25 @@
+---
+title: "BrainSignsNET: Deep Learning-Based 3D Anatomical Landmark Detection in Human Brain Imaging."
+description: "Accurate detection of anatomical landmarks in brain Magnetic Resonance Imaging (MRI) scans is essential for reliable spatial normalization, image alignment, and quantitative neuroimaging analyses. In this study, we present BrainSignsNET, a deep learn..."
+date: "2026-12-05"
+category: "ia-radiologia"
+pubmedId: "43142551"
+author: "Siavash Shirzadeh Barough, Catalina Ventura, Murat Bilgel et al."
+tags: ["Anatomical landmark detection", "Brain MRI", "Deep learning"]
+---
+
+## Resumen
+
+Accurate detection of anatomical landmarks in brain Magnetic Resonance Imaging (MRI) scans is essential for reliable spatial normalization, image alignment, and quantitative neuroimaging analyses. In this study, we present BrainSignsNET, a deep learning model for three-dimensional (3D) landmark detection on raw T1-weighted scans. Our approach leverages a multi-task 3D convolutional neural network that integrates an attention decoder branch with a multi-class decoder branch to generate precise 3D heatmaps, from which landmark coordinates are extracted. The model was trained and internally validated on T1-weighted Magnetization-Prepared Rapid Gradient-Echo (MPRAGE) scans from the Baltimore Longitudinal Study of Aging (BLSA) and the Biomarkers of Cognitive Decline in Adults at Risk for AD (BIOCARD) studies. It was tested on held-out participants from these studies, on a clinical cohort from the Johns Hopkins Hydrocephalus Clinic, on participants from the National Alzheimer's Coordinating Center (NACC), and on public pediatric and brain-tumour scans. Training and internal testing used 3,389 scans from 1,293 participants, most of them older adults. Three-dimensional data augmentation was applied during training. On 669 test scans from 259 held-out participants, BrainSignsNET localized 23 landmarks with a mean Euclidean distance (MED) of 2.30&#xa0;mm, 95% CI 2.24-2.37 from the reference labels. Against manual annotation, it had the lowest error of six methods trained and tuned under one protocol, including nnLandmark and a re-implemented 3D Faster R-CNN (3.40&#xa0;mm versus 3.43-4.26&#xa0;mm), and it was closer to the rater than its own training labels (3.95&#xa0;mm); differences between the heatmap-based methods were smaller than the inter-rater distance (2.93&#xa0;mm). The anterior and posterior commissures were localized 1.66 and 2.00&#xa0;mm from manual annotation. Fine-tuned on 40 manually annotated scans, the trained model reached an MED of 2.13&#x2009;&#xb1;&#x2009;0.10&#xa0;mm, compared with 2.76&#x2009;&#xb1;&#x2009;0.24&#xa0;mm from random initialization. Code and trained weights are publicly available. Accurate anatomical landmark detection on brain MRI scans should benefit many imaging tasks, including registration, alignment, and quantitative analyses.
+
+## Información del artículo
+
+- **Revista:** Neuroinformatics
+- **Fecha de publicación:** 2026-12-05
+- **Autores:** Siavash Shirzadeh Barough, Catalina Ventura, Murat Bilgel, Marilyn S Albert, Michael I Miller
+- **DOI:** [10.1007/s12021-026-09834-w](https://doi.org/10.1007/s12021-026-09834-w)
+- **PubMed ID:** [43142551](https://pubmed.ncbi.nlm.nih.gov/43142551/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43142551/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).

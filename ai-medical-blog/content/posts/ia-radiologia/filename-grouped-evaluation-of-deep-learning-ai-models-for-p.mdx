@@ -1,0 +1,25 @@
+---
+title: "Filename-grouped evaluation of deep learning AI models for pediatric pneumonia classification in chest radiographs."
+description: "Retrospective chest-radiograph classification requires explicit reporting of dataset labels and grouping assumptions. We evaluated 5,856 public pediatric chest radiographs in two tasks: NORMAL versus PNEUMONIA and BACTERIAL versus VIRAL dataset-label..."
+date: "2026-01-01"
+category: "ia-radiologia"
+pubmedId: "43138183"
+author: "Saksham Sigdel, Saroj Nepal, Saurav Nepal"
+tags: []
+---
+
+## Resumen
+
+Retrospective chest-radiograph classification requires explicit reporting of dataset labels and grouping assumptions. We evaluated 5,856 public pediatric chest radiographs in two tasks: NORMAL versus PNEUMONIA and BACTERIAL versus VIRAL dataset-label classification. Subtype labels were derived from filenames and lacked a uniform microbiological reference standard. Filename-grouped evaluation used subtype-qualified keys linked by exact decoded-image duplicates; patient identities were not independently verified. We completed 16 models: five grouped InceptionV3 runs for Task 1, five matched pairs of grouped and image-level DenseNet121 runs for Task 2, and one original-folder Task 2 comparator. Five repeated holdouts used seeds 17, 29, 42, 71 and 101; grouped seed-42 models supplied the primary estimates. Thresholds were selected using tuning balanced accuracy, with threshold sensitivity and filename-group bootstrap intervals. Primary accuracy was 94.90% (95% CI 93.23-96.40) for Task 1 and 77.03% (71.89-81.81) for Task 2; AUROC was 0.9846 and 0.8319, respectively. Across five Task 2 runs, mean accuracy was 77.42% for grouped and 77.88% for image-level partitions, a grouped-minus-image difference of -0.46 percentage points. The separate original-folder comparator achieved 92.82% accuracy and AUROC 0.9583. The controlled results show similar mean performance under the two specified partition rules. The larger original-folder difference cannot be attributed specifically to patient leakage. This dataset audit and evaluation-design replication supports transparent reporting of grouping uncertainty; it establishes neither verified patient independence nor clinical etiologic diagnosis.
+
+## Información del artículo
+
+- **Revista:** PloS one
+- **Fecha de publicación:** 2026-01-01
+- **Autores:** Saksham Sigdel, Saroj Nepal, Saurav Nepal
+- **DOI:** [10.1371/journal.pone.0364142](https://doi.org/10.1371/journal.pone.0364142)
+- **PubMed ID:** [43138183](https://pubmed.ncbi.nlm.nih.gov/43138183/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43138183/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
