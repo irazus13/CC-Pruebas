@@ -1,0 +1,25 @@
+---
+title: "Glioma characterization via radiomics analysis: a two-center brain MRI intensity harmonization through generative U-Net."
+description: "Glioma diagnosis and follow-up rely on magnetic resonance imaging (MRI), while the World Health Organization classification relies on both histology and genetic mutations, such as isocitrate dehydrogenase (IDH). Variability in MRI prot..."
+date: "2026-12-07"
+category: "ia-radiologia"
+pubmedId: "43147479"
+author: "Alessia Lindemann, Riccardo Levi, Giovanni Savini et al."
+tags: ["Artificial intelligence", "Glioma", "Machine learning", "Magnetic resonance imaging", "Radiomics"]
+---
+
+## Resumen
+
+**OBJECTIVE:** Glioma diagnosis and follow-up rely on magnetic resonance imaging (MRI), while the World Health Organization classification relies on both histology and genetic mutations, such as isocitrate dehydrogenase (IDH). Variability in MRI protocols limits the generalizability of machine learning (ML) models. We aimed to develop a generative model for cross-scanner harmonization and evaluate its reliability through radiomics-based IDH prediction. **MATERIALS AND METHODS:** This retrospective study included glioma patients from two university hospitals, considering four MRI sequences: T1-weighted, T2-weighted, contrast-enhanced (CE) T1-weighted, and fluid-attenuated inversion recovery (FLAIR). A three-dimensional U-Net-based generative model was trained on the BraTS 2024 dataset and evaluated at both centers. Tumor volumes of interest were segmented using a three-dimensional nnU-Net model and refined by neuroradiologists. Radiomics features were extracted using PyRadiomics, and ML models trained on the Center 1 dataset were validated on the Center 2 dataset. Performance between original and generated images was compared. **RESULTS:** The model was able to harmonize signal profiles while preserving anatomical structures. The mean structural similarity index measure-SSIM was: 0.808 (T1-weighted), 0.968 (T2-weighted), 0.939 (CE T1-weighted), and 0.935 (FLAIR) for Center 1; 0.981, 0.942, 0.788, and 0.778 for Center 2, respectively. Radiomics derived from the harmonized images showed sequence-dependent area under the receiver operating characteristic curve changes: +0.122 (FLAIR), +0.060 (T2-weighted), +0.032 (T1-weighted), and +0.022 CE T1-weighted for Center 1; +0.135 (CE T1-weighted), +0.102 (FLAIR), +0.031 (T2-weighted), -0.013 (T1-weighted). **CONCLUSION:** The proposed generative ML model improved MRI harmonization across the two institutions and enhanced radiomics-based IDH classification, highlighting its potential translational value for multicentric glioma studies. **KEY POINTS:** Question Can generative MRI harmonization reduce inter-scanner variability in multicenter glioma imaging and improve the robustness of radiomics-based IDH mutation prediction across institutions? Findings Three-dimensional dynamic U-Net preserved anatomical fidelity and improved external radiomics-based IDH-prediction performance after harmonization, with sequence-dependent benefits across centers. Relevance statement This study demonstrates that generative ML-based MRI harmonization improves the robustness of radiomics-driven IDH prediction across centers, supporting more reliable noninvasive tumor characterization and facilitating the clinical translation of radiomics and AI tools in multicenter neuro-oncology practice.
+
+## Información del artículo
+
+- **Revista:** European radiology experimental
+- **Fecha de publicación:** 2026-12-07
+- **Autores:** Alessia Lindemann, Riccardo Levi, Giovanni Savini, Marco Riva, Marco Grimaldi
+- **DOI:** [10.1186/s41747-026-00853-5](https://doi.org/10.1186/s41747-026-00853-5)
+- **PubMed ID:** [43147479](https://pubmed.ncbi.nlm.nih.gov/43147479/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43147479/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
