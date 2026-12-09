@@ -1,0 +1,25 @@
+---
+title: "Microstructure- and physics-informed LGE synthesis for robust ischemic myocardial scar segmentation."
+description: "Late gadolinium enhancement (LGE) cardiovascular magnetic resonance imaging is the clinical reference standard for noninvasive assessment of myocardial scar. However, the apparent extent of ischemic myocardial scar depends on imaging ..."
+date: "2026-12-08"
+category: "ia-radiologia"
+pubmedId: "43154477"
+author: "Isabel Margolis, Verena C Wilzeck, Andrea Biondo et al."
+tags: ["Cardiac MRI", "Deep learning", "Late gadolinium enhancement", "Myocardial scar", "Synthetic data"]
+---
+
+## Resumen
+
+**BACKGROUND:** Late gadolinium enhancement (LGE) cardiovascular magnetic resonance imaging is the clinical reference standard for noninvasive assessment of myocardial scar. However, the apparent extent of ischemic myocardial scar depends on imaging characteristics such as spatial resolution, noise, and contrast, as well as on the heterogeneous microstructure of the infarcted myocardium. Consequently, reference annotations derived from clinical LGE images exhibit acquisition-dependent variability, which can propagate to scar segmentation networks trained on these annotations. This study introduces a microstructure- and physics-informed framework for generating synthetic LGE images with acquisition-independent, high-resolution reference scar masks, enabling robust training of ischemic scar segmentation models. **METHODS:** A microstructure- and physics-informed framework was developed to generate synthetic LGE images from simulated high-resolution representations of myocardial microstructure using generative models and MRI signal modeling. Reference scar masks were derived directly from the same microstructural representations, independently of the synthesized LGE images, thereby allowing imaging characteristics to be varied while maintaining a consistent reference. Segmentation networks were trained exclusively on the resulting synthetic datasets. Performance was evaluated on an in-house in vivo LGE cohort of patients with myocardial infarction and the EMIDEC dataset, while robustness to spatial resolution and noise variations was assessed using a post-mortem porcine dataset. Furthermore, ensembles of models trained on independently generated synthetic datasets were used to estimate ensemble-based predictive uncertainty. **RESULTS:** Segmentation networks trained exclusively on synthetic data achieved performance comparable to the in vivo-trained model on both the in-house test cohort (Dice scores: 0.89-0.90 vs. 0.89) and the external EMIDEC dataset (Dice scores: 0.88-0.89 vs. 0.88). In the post-mortem porcine dataset, synthetic models showed reduced sensitivity to variations in spatial resolution and noise compared to the in vivo-trained network. Ensembles trained on independently generated synthetic datasets exhibited a positive correlation between confidence and pixel-wise prediction accuracy. **CONCLUSION:** The synthesis of LGE images from high-resolution representations of myocardial microstructure enables the generation of synthetic image-label pairs with acquisition-independent reference scar masks for ischemic myocardial scar segmentation. Segmentation models trained exclusively on these synthetic datasets achieved performance comparable to that of in vivo-trained models while demonstrating improved robustness to variations in spatial resolution and noise, and enabling ensemble-based predictive uncertainty estimation.
+
+## Información del artículo
+
+- **Revista:** Journal of cardiovascular magnetic resonance : official journal of the Society for Cardiovascular Magnetic Resonance
+- **Fecha de publicación:** 2026-12-08
+- **Autores:** Isabel Margolis, Verena C Wilzeck, Andrea Biondo, Christian T Stoeck, Robert Manka
+- **DOI:** [10.1016/j.jocmr.2026.103718](https://doi.org/10.1016/j.jocmr.2026.103718)
+- **PubMed ID:** [43154477](https://pubmed.ncbi.nlm.nih.gov/43154477/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43154477/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).

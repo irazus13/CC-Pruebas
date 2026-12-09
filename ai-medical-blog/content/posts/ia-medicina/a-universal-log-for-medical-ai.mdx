@@ -1,0 +1,25 @@
+---
+title: "A universal log for medical AI."
+description: "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to ..."
+date: "2026-12-08"
+category: "ia-medicina"
+pubmedId: "43154588"
+author: "Ayush Noori, Aaron E Boussina, Hai Ho Bich et al."
+tags: []
+---
+
+## Resumen
+
+Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent. As medicine deploys AI tools at scale, there is no standard way to record how, when, by whom, and for whom these models are used. Without such records, it is difficult to measure real-world performance and outcomes, detect adverse events, or identify bias and dataset drift2. Here we introduce MEDLOG, a protocol for event-level logging of medical AI. Each time an AI model interacts with a human, another algorithm, or an automated workflow, MEDLOG creates a record. Each record contains nine core fields: header, model, user, target, inputs, artifacts, outputs, outcomes, and feedback. We apply MEDLOG across four deployments in the US, Switzerland, and Vietnam: intensive care unit (ICU) deterioration prediction, tetanus progression monitoring from wearable signals, automated sepsis quality reporting, and patient attendance prediction. MEDLOG records capture model behavior, workflow interactions, and downstream outcomes, including AI performance degradation during severe weather events in patient attendance prediction and increased laboratory testing after ICU deterioration alerts. MEDLOG limits the data footprint through risk-based sampling and lifecycle-aware retention policies, and write-behind caching supports deployment in low-resource settings with intermittent network access. It also supports detailed traces for complex, agentic, or multi-stage workflows, creating a foundation for continuous monitoring, auditing, and improvement of medical AI.
+
+## Información del artículo
+
+- **Revista:** Nature
+- **Fecha de publicación:** 2026-12-08
+- **Autores:** Ayush Noori, Aaron E Boussina, Hai Ho Bich, James Anibal, Julia Maslinski
+- **DOI:** [10.1038/s41586-026-11510-7](https://doi.org/10.1038/s41586-026-11510-7)
+- **PubMed ID:** [43154588](https://pubmed.ncbi.nlm.nih.gov/43154588/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43154588/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
