@@ -1,0 +1,25 @@
+---
+title: "Multimodal Sleep Staging for Rapid Eye Movement Sleep Behavior Disorder in Clinical Polysomnography: Algorithm Development and Validation Study."
+description: "Accurate identification of rapid eye movement (REM) sleep is critical for diagnosing REM sleep behavior disorder (RBD), yet automated sleep staging models, particularly single-channel electroencephalography (EEG) models trained on hea..."
+date: "2026-12-09"
+category: "investigacion"
+pubmedId: "43159636"
+author: "Katarina Gunter, Nivedita Bijlani, Gary Dennis et al."
+tags: ["REM sleep behavior disorder", "automatic sleep staging", "deep learning", "electrooculography", "machine learning"]
+---
+
+## Resumen
+
+**BACKGROUND:** Accurate identification of rapid eye movement (REM) sleep is critical for diagnosing REM sleep behavior disorder (RBD), yet automated sleep staging models, particularly single-channel electroencephalography (EEG) models trained on healthy cohorts, may not generalize to clinical populations in whom REM physiology is altered. **OBJECTIVE:** This study aimed to quantify how well existing sleep staging models generalize to a clinical cohort including RBD, and to identify, using learned attention weights, which polysomnography signals improve staging, with REM agreement in RBD as the primary outcome. **METHODS:** A random forest (RF) using hand-crafted EEG, electro-oculography (EOG) and chin electromyography (EMG) features and AttnSleep, a single-channel EEG deep learning model trained on Sleep-EDF and the Sleep Heart Health Study, were applied without retraining to 89 in-clinic PSGs from 3 UK sites (SleepWearables study) and 53 healthy older controls (Montreal Archive of Sleep Studies [MASS]). AttnSleep was then retrained by 10-fold cross-validation on 119 participants (66 SleepWearables, including 22 with RBD; 53MASS controls), extended to accept multichannel EEG, EOG, chin EMG, and ECG, and used to derive modality weights. Within each fold, these weights guided selection of a reduced model of 4 EEG channels plus one non-EEG modality. Agreement with expert manual scoring was measured using Cohen &#x3ba;, with participant-level permutation tests and Holm correction. **RESULTS:** Without retraining, the RF outperformed AttnSleep (overall &#x3ba; 0.56 vs 0.49), most markedly for REM in RBD (&#x3ba; 0.51 vs 0.18); this comparison is descriptive, as the models differ in training data, inputs, and architecture. After retraining, the full multimodal montage modestly improved overall agreement over single-channel EEG (&#x3ba; 0.63 vs 0.61) but not in RBD (&#x3ba; 0.54 vs 0.53). EOG weighting was higher in RBD than in non-RBD participants (0.286 vs 0.178). A model combining four EEG channels with EOG matched the full montage overall (&#x3ba; 0.63) and had the highest agreement in RBD (&#x3ba; 0.56). For the primary outcome, REM agreement in RBD, it did not differ significantly from single-channel EEG after correction (REM &#x3ba; 0.57 vs 0.53; difference 0.05, 95% CI 0.01 to 0.09; Holm-adjusted P=.09). Relative to the same 4 EEG channels alone, adding EOG significantly improved REM agreement in RBD (&#x394;&#x3ba; 0.08, Holm-adjusted P=.002), whereas adding EMG or ECG did not. REM agreement in RBD remained below that typically reported between human scorers. **CONCLUSIONS:** Single-channel EEG models trained on healthy cohorts generalized poorly to clinical populations, particularly for REM in RBD. A targeted model combining EEG with EOG did not significantly outperform single-channel EEG for REM in RBD; however, when added to the same EEG channels, EOG was the only modality to improve REM staging, suggesting that the composition of the input signal set may matter more than its size. These preliminary findings require confirmation in larger RBD cohorts.
+
+## Información del artículo
+
+- **Revista:** Journal of medical Internet research
+- **Fecha de publicación:** 2026-12-09
+- **Autores:** Katarina Gunter, Nivedita Bijlani, Gary Dennis, Christine Lo, Timothy Quinnell
+- **DOI:** [10.2196/101888](https://doi.org/10.2196/101888)
+- **PubMed ID:** [43159636](https://pubmed.ncbi.nlm.nih.gov/43159636/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43159636/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
