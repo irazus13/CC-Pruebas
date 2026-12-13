@@ -1,0 +1,25 @@
+---
+title: "Vision-Language Model for Electrocardiogram Quality Assessment with Textual Rationales: Leave-One-Subject-Out Evaluation and Exploratory Expert Review."
+description: "We compared a general-purpose vision-language model's scores for single-lead electrocardiogram (ECG) quality with three reference classes and examined its rationales for maximal disagreements. Without task-specific fine-tuning, GPT-5.2 scored 32,956 ..."
+date: "2026-11-28"
+category: "ia-radiologia"
+pubmedId: "43177097"
+author: "Haesung Lee, Myung Jin Chung, Kwangmo Yang et al."
+tags: ["biomedical sensing", "electrocardiogram", "signal-quality assessment", "threshold calibration", "vision&#x2013;language model"]
+---
+
+## Resumen
+
+We compared a general-purpose vision-language model's scores for single-lead electrocardiogram (ECG) quality with three reference classes and examined its rationales for maximal disagreements. Without task-specific fine-tuning, GPT-5.2 scored 32,956 ten-second waveform images from 15 subjects in the Brno University of Technology ECG Quality Database. A labeled 600-segment pilot informed the fixed prompt and was excluded from evaluation. Leave-one-subject-out calibration selected cutoffs of 4 and 7 on the 0-10 noise scale in all 15 folds. Across 32,356 held-out segments, accuracy was 88.43%, macro F1 was 0.899, and sensitivity for unreadable segments (class 3) was 95.58%. One subject contributed 89.6% of reference class-3 segments. After both prompt-development subjects were excluded, class-3 sensitivity was 62.95% with the original cutoffs and 59.92% after recalibration. The archive could not distinguish model-returned scores of 5 from parser defaults. All 34 segments labeled unreadable but classified as high quality came from one recording. A cardiologist who saw the model outputs but not the reference labels assigned 30 to class 1 and four to class 2 and rated 30 rationales favorably. The pooled results mask substantial variation between subjects; the exploratory review cannot establish which labels were correct or whether rationales improved decisions.
+
+## Información del artículo
+
+- **Revista:** Sensors (Basel, Switzerland)
+- **Fecha de publicación:** 2026-11-28
+- **Autores:** Haesung Lee, Myung Jin Chung, Kwangmo Yang, Darae Kim, Taeyoung Kim
+- **DOI:** [10.3390/s26237512](https://doi.org/10.3390/s26237512)
+- **PubMed ID:** [43177097](https://pubmed.ncbi.nlm.nih.gov/43177097/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43177097/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).

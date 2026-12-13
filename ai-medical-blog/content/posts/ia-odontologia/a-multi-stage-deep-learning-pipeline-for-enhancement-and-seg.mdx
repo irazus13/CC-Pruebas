@@ -1,0 +1,25 @@
+---
+title: "A Multi-Stage Deep Learning Pipeline for Enhancement and Segmentation of Panoramic Dental Radiographs."
+description: "Background/Objectives: Segmenting panoramic dental radiographs is essential for clinical inspection, computer-aided diagnosis, and targeted image analysis. We present a multi-stage deep learning pipeline for binary semantic segmentation of the dentit..."
+date: "2026-12-07"
+category: "ia-odontologia"
+pubmedId: "43174552"
+author: "Ali Alasali, Fawaz Alsolami, Abdullah Marish Ali"
+tags: ["U-Net", "binary semantic segmentation", "coarse-to-fine segmentation", "deep learning", "dental panoramic radiograph"]
+---
+
+## Resumen
+
+Background/Objectives: Segmenting panoramic dental radiographs is essential for clinical inspection, computer-aided diagnosis, and targeted image analysis. We present a multi-stage deep learning pipeline for binary semantic segmentation of the dentition. Methods: First, a U-Net enhancement model, trained on target images, converts the radiograph into an image that retains the tooth crowns, emphasizes the roots and attenuates the surrounding anatomy. Unlike fixed filters such as histogram equalization, this enhancement is learned and specific to the segmentation task. A Laplacian edge overlay then makes boundaries explicit. Second, a segmentation model predicts a coarse mask of the dentition, which is used to crop the dental region. Third, a refinement model segments the cropped region, and the refined mask is mapped back to the original dimensions. We evaluate on two public panoramic radiograph sets: 116 images (Dataset 1, five-fold cross-validation) and 1000 images (Tufts Dental Database, held-out test), with models trained and tested separately on each dataset. Results: The pipeline achieves mean Dice/IoU of 0.9699/0.9418 and 0.9532/0.9129 on the two datasets, respectively. An ablation study with paired statistical tests shows that the accuracy comes from the coarse-to-fine decomposition. Our results show that the enhancement stage helps on the smaller dataset: removing it lowers the Dice coefficient by 0.0145 on Dataset 1 but raises it by 0.0013 on the Tufts Dental Database. It therefore could be more useful for visual inspection rather than for improving machine learning-based segmentation, although with task-specific targets it could support future segmentation tasks. Conclusions: These results suggest that localization followed by refinement effectively yields accurate tooth masks.
+
+## Información del artículo
+
+- **Revista:** Diagnostics (Basel, Switzerland)
+- **Fecha de publicación:** 2026-12-07
+- **Autores:** Ali Alasali, Fawaz Alsolami, Abdullah Marish Ali
+- **DOI:** [10.3390/diagnostics16234157](https://doi.org/10.3390/diagnostics16234157)
+- **PubMed ID:** [43174552](https://pubmed.ncbi.nlm.nih.gov/43174552/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43174552/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
