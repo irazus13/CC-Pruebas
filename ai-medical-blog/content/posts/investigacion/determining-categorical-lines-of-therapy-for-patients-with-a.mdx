@@ -1,0 +1,25 @@
+---
+title: "Determining Categorical Lines of Therapy for Patients With Advanced Cancers in US and Canadian Real-World Oncology Databases: Retrospective Cohort Study."
+description: "In oncology, lines of antineoplastic systemic therapy inform treatment eligibility. Manually deriving lines of therapy (LoTs) from medical records is resource-intensive, motivating the creation of automated algorithms frequently devel..."
+date: "2026-12-14"
+category: "investigacion"
+pubmedId: "43186232"
+author: "Leslie Brown, Emanuel Krebs, Bret Nestor et al."
+tags: ["EHR", "LoT", "automated algorithms", "deep learning", "electronic health record"]
+---
+
+## Resumen
+
+**BACKGROUND:** In oncology, lines of antineoplastic systemic therapy inform treatment eligibility. Manually deriving lines of therapy (LoTs) from medical records is resource-intensive, motivating the creation of automated algorithms frequently developed on single-jurisdiction data and evaluated in-domain. Ensuring cross-jurisdictional transportability of LoT algorithms is essential for consistent real-world evidence development. **OBJECTIVE:** This study aimed to assess the transportability of 2 algorithms for determining categorical LoT using 2 real-world oncology databases from the United States and Canada. **METHODS:** This retrospective cohort study used administrative data from the Flatiron Health Research Database (United States) and British Columbia (BC) Cancer (Canada). We included adults with advanced solid cancers who underwent genomic testing between 2011 and 2023 (Flatiron Health) and between 2012 and 2025 (BC Cancer), with LoT data available. LoT labels were defined algorithmically (Flatiron Health) or manually (BC Cancer). We applied 2 algorithms to predict LoT at the medication record level: a cyclic algorithm trained on Canadian data, and a BERT (bidirectional encoder representations from transformers) model trained on US data. To mitigate class imbalance, we combined later lines into a third-line-and-above category and trained BERT with stratified sampling and class-weighted loss. We evaluated in-domain and out-of-domain performance in tumor-specific and tumor-agnostic cohorts using a cross-design. We assessed weighted F1-scores, accuracy, and area under the receiver operating characteristic curve (AUROC) and area under the precision-recall curve (AUPRC), where applicable. Sensitivity analyses considered patient-level performance, temporal patterns, and restricted feature sets. This study conformed to TRIPOD+AI (Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis-Artificial Intelligence) guidelines. **RESULTS:** We included 32,996 patients from Flatiron Health and 1035 patients from BC Cancer. Tumor-specific cohorts spanned 10 and 4 tumor types, respectively. Tumor-agnostic cohorts comprised 10 and 6 tumor types. At the medication record level, the cyclic algorithm produced moderate in-domain performance tumor-agnostically (weighted F1-score=0.710; accuracy=0.716) and tumor-specifically (weighted F1-score=0.622-0.754; accuracy=0.645-0.779). The BERT model demonstrated better in-domain performance tumor-agnostically (weighted F1-score=0.803; accuracy=0.809) and tumor-specifically (weighted F1-score=0.730-0.905; accuracy=0.737-0.915). Out-of-domain, algorithm performance declined. Tumor-agnostically, weighted F1-score and accuracy fell by -11.3% (95% CI -22.6% to 1.1%) and -6.3% (95% CI -10.6% to -2.1%) for the cyclic algorithm, and by -12.5% (95% CI -21.3% to -3.7%) and -13.2% (95% CI -19.1% to -7.3%) for BERT. Tumor-specifically, changes in weighted F1-score and accuracy ranged from -35.4% to -1.2% for the cyclic algorithm and from -18% to +3.6% for BERT. AUROC and AUPRC of BERT indicated variable discriminative ability in-domain and out-of-domain. Sensitivity analysis at the patient level produced lower and variable performance. Sensitivity analyses of temporal patterns and restricted feature sets produced robust in-domain but sensitive out-of-domain performance. **CONCLUSIONS:** This study highlights how automated approaches can support cross-jurisdictional data harmonization and real-world evidence in oncology, where manual review is infeasible.
+
+## Información del artículo
+
+- **Revista:** JMIR cancer
+- **Fecha de publicación:** 2026-12-14
+- **Autores:** Leslie Brown, Emanuel Krebs, Bret Nestor, Dean A Regier, Deirdre Weymann
+- **DOI:** [10.2196/102070](https://doi.org/10.2196/102070)
+- **PubMed ID:** [43186232](https://pubmed.ncbi.nlm.nih.gov/43186232/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43186232/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).

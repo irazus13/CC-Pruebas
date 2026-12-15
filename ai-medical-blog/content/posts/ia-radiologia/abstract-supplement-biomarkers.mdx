@@ -1,0 +1,25 @@
+---
+title: "Abstract Supplement: Biomarkers."
+description: "Early and accurate dementia diagnosis is critical for patient care. Accelerated MRI protocols reduce scan times from &#x223c;20 minutes to &#x223c;6 minutes, improving accessibility and comfort. However, it remains unclear whether the..."
+date: "2026-12-01"
+category: "ia-radiologia"
+pubmedId: "43185702"
+author: "Moona Mazher, Miguel Rosa-Grilo, Haroon Chughtai et al."
+tags: []
+---
+
+## Resumen
+
+**BACKGROUND:** Early and accurate dementia diagnosis is critical for patient care. Accelerated MRI protocols reduce scan times from &#x223c;20 minutes to &#x223c;6 minutes, improving accessibility and comfort. However, it remains unclear whether these rapid scans maintain the diagnostic performance of routine MRI for AI-based dementia detection. Here, we show that accelerated MRI performs comparably to conventional scans when analyzed with a pretrained AI foundation model. **METHODS:** We analyzed 169 participants with paired routine (20 min) and accelerated (6 min) MRI scans, including T1, T2, and FLAIR sequences acquired on a 3T Prisma scanner using Wave-CAIPI and GRAPPA acceleration [1]. A pretrained 3D Bi-Directional xLSTM-UNet [2], trained via masked autoencoding on 60,551 unlabeled MRIs, was fine-tuned separately for routine and accelerated scans. Alongside neurodegenerative-disease classification, we evaluated brain-age estimation and whole-brain segmentation to assess preservation of age-related and structural information. Pseudo-labels for 32 brain regions were generated using SynthSeg and FreeSurfer. Task-specific heads or decoders were added to the pretrained encoder, and performance was evaluated on a 15% held-out test set with five-fold cross-validation. **RESULTS:** Routine scans achieved 85.9% accuracy for multi-class neurodegenerative-disease vs. control, while accelerated scans reached 82.9% (Cohen's &#x3ba; = 0.64). For AD vs. control, routine scans achieved 90.2% and accelerated 91.6% accuracy (&#x3ba; = 0.67). Brain-age estimation showed high consistency between scan types (MAE 5.60 vs. 5.88; Pearson r = 0.946; Spearman &#x3c1; = 0.832). Segmentations trained using pseudo-labels from SynthSeg and FreeSurfer were highly consistent across scan types: SynthSeg Dice 0.913 vs. 0.912 (r&#xa0;=&#xa0;0.83; &#x3c1; = 0.85), FreeSurfer Dice 0.928 for both (r&#xa0;=&#xa0;0.873; &#x3c1; = 0.552). Overall, accelerated scans performed comparably to routine scans across classification, brain-age, and segmentation tasks. **CONCLUSION:** Accelerated MRI, combined with a pretrained AI foundation model, performs comparably to conventional scans for automated dementia detection, providing rapid, reliable outputs and supporting more efficient neuroimaging workflows. These findings suggest ultra-fast MRI could enable earlier detection of neurodegenerative disease and facilitate broader clinical implementation of AI-based dementia diagnostics. References 1. Rosa-Grilo M, et al. Alzheimer's &amp; Dementia. 2025;21(6):e70341. 2. Mazher M, et al. Medical Imaging with Deep Learning.
+
+## Información del artículo
+
+- **Revista:** Alzheimer's &amp; dementia : the journal of the Alzheimer's Association
+- **Fecha de publicación:** 2026-12-01
+- **Autores:** Moona Mazher, Miguel Rosa-Grilo, Haroon Chughtai, David Thomas, Millie Beament
+- **DOI:** [10.1002/alz71966_000513](https://doi.org/10.1002/alz71966_000513)
+- **PubMed ID:** [43185702](https://pubmed.ncbi.nlm.nih.gov/43185702/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43185702/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
