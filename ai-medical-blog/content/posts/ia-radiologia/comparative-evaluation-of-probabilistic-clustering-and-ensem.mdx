@@ -1,0 +1,25 @@
+---
+title: "Comparative evaluation of probabilistic clustering and ensemble machine learning for coronary heart disease classification."
+description: "Coronary heart disease (CHD) remains a leading cause of mortality worldwide. Classical statistical models have long been used for risk stratification, while the growing availability of structured clinical data has motivated the evalua..."
+date: "2026-12-15"
+category: "ia-radiologia"
+pubmedId: "43190895"
+author: "Roberta Fusco, Vincenza Granata, Stefania Tamburrini et al."
+tags: ["Coronary heart disease", "Gaussian mixture model", "Logistic regression", "Machine learning", "XGBoost"]
+---
+
+## Resumen
+
+**BACKGROUND:** Coronary heart disease (CHD) remains a leading cause of mortality worldwide. Classical statistical models have long been used for risk stratification, while the growing availability of structured clinical data has motivated the evaluation of ensemble machine learning (ML) methods capable of capturing nonlinear relationships among clinical variables; however, the "black-box" nature of many ML algorithms limits their clinical adoption. **METHODS:** In this study, we conducted a comprehensive comparative analysis using the benchmark South African Heart Disease dataset (n&#x2009;=&#x2009;462), based on structured clinical and biochemical variables rather than imaging-derived biomarkers (no echocardiographic, coronary angiographic, or coronary CT/MR-derived variables were available in, or analyzed from, this dataset). We evaluated supervised classification models (logistic regression, linear discriminant analysis, quadratic discriminant analysis) against ensemble tree-based methods (Random Forest, XGBoost). Furthermore, we integrated an unsupervised probabilistic approach using Gaussian mixture models (GMM) for exploratory phenotyping. To ensure clinical interpretability, SHapley Additive exPlanations (SHAP) were applied to the XGBoost model. **RESULTS:** In the supervised classification task, logistic regression achieved the highest Area Under the Curve (AUC&#x2009;=&#x2009;0.769), closely followed by LDA (AUC&#x2009;=&#x2009;0.766); the ensemble methods XGBoost (AUC&#x2009;=&#x2009;0.712) and random forest (AUC&#x2009;=&#x2009;0.714) showed numerically lower AUC values, although no pairwise difference remained statistically significant after Bonferroni correction. SHAP analysis identified age, LDL cholesterol, cumulative tobacco consumption, and family history of heart disease as the variables contributing most to the model output, with nonlinear patterns that should be regarded as model-derived and exploratory. Unsupervised GMM analysis identified two clusters based on age, obesity, LDL, and systolic blood pressure, one with a higher CHD prevalence (52.6%) and one with a lower CHD prevalence (27.4%); because the data are cross-sectional, these figures describe prevalence and not future cardiovascular risk. **CONCLUSION:** On this retrospective dataset, classical linear models classified CHD status at least as well as ensemble methods, with no statistically demonstrated superiority of either approach. GMM clustering and SHAP-explained XGBoost add an interpretable, exploratory description of the data. Extension of this framework to quantitative imaging biomarkers (e.g., coronary artery calcium scoring and plaque characterization on coronary CT angiography, or myocardial structural and perfusion parameters on cardiac MRI) is a future perspective.
+
+## Información del artículo
+
+- **Revista:** La Radiologia medica
+- **Fecha de publicación:** 2026-12-15
+- **Autores:** Roberta Fusco, Vincenza Granata, Stefania Tamburrini, Anna Ferrarelli, Pasquale Di Monaco
+- **DOI:** [10.1007/s11547-026-02331-9](https://doi.org/10.1007/s11547-026-02331-9)
+- **PubMed ID:** [43190895](https://pubmed.ncbi.nlm.nih.gov/43190895/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43190895/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
