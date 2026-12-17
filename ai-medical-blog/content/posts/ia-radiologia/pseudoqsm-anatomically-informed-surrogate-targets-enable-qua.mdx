@@ -1,0 +1,25 @@
+---
+title: "PseudoQSM: Anatomically informed surrogate targets enable quantitative susceptibility reconstruction without paired or multi-orientation susceptibility references."
+description: "Deep learning-based quantitative susceptibility mapping (QSM) is limited by the scarcity of paired training data, because high-quality susceptibility references typically require costly multi-orientation COSMOS acquisitions. We investigated whether w..."
+date: "2026-12-16"
+category: "ia-radiologia"
+pubmedId: "43198805"
+author: "Simon Graf, Walter A Wohlgemuth, Andreas Deistung"
+tags: ["domain adaptation", "quantitative susceptibility mapping, magnetic resonance imaging, deep learning, inverse problems, surrogate training data, physics-informed learning"]
+---
+
+## Resumen
+
+Deep learning-based quantitative susceptibility mapping (QSM) is limited by the scarcity of paired training data, because high-quality susceptibility references typically require costly multi-orientation COSMOS acquisitions. We investigated whether widely available structural T1-weighted MRI can be transformed into surrogate susceptibility training data for field-to-susceptibility inversion. A total of 1250 whole-brain T1-weighted datasets from healthy and pathological brains were converted into pseudo-susceptibility maps using intensity-based contrast modeling and anatomy-guided calibration to literature-derived susceptibility values. A 3D U-Net (PseudoQSM) was trained on these maps and evaluated without any adaptation to in-vivo data (zero-shot) on a public multi-orientation dataset (7 volunteers, 126 single-orientation datasets) and an independent in-house cohort (61 volunteers). Supervised and self-supervised cohort adaptations, established iterative and deep learning QSM methods, ablation training runs and controlled field-domain perturbations were additionally evaluated. Across deep and cortical gray matter, zero-shot PseudoQSM reproduced COSMOS susceptibility with a Deming slope of 0.934 for the primary zero-shot instance (0.892 to 0.934 across three instances), exceeding all compared QSM methods (at most 0.853) and all reference-free adaptation variants. Supervised adaptation with COSMOS targets yielded a slope of 0.939 (0.939 to 0.968 across instances) and substantially improved image quality and orientation reproducibility (susceptibility NRMSE decreased from 79.33% to 53.96%, mean ICC increased from 0.674 to 0.808). In white matter (WM) regions, the WM-cortex difference of zero-shot PseudoQSM deviated from that of COSMOS by only 0.002 to 0.003 ppm on average, compared with 0.004 to 0.005 ppm for the other evaluated QSM methods. In addition, no visible streaking was observed around a large aneurysm. Artificially induced iron increases and lesions of 3 to 10 mm in diameter were recovered at 96-98% and 87-94 %, respectively. Deliberately miscalibrated training targets shifted the regional estimates in putamen, caudate and hippocampus by at most 8% and in pallidum by 20% of the imposed shift. These findings indicate that regional susceptibility is derived largely from the measured field and that training targets need anatomically plausible structure rather than exact values. Paired or multi-orientation susceptibility references were therefore not required for accurate QSM in gray matter and agreement with COSMOS in WM regions of healthy volunteers. This strategy may generalize to other inverse problems with well-characterized forward models but limited reference data.
+
+## Información del artículo
+
+- **Revista:** NeuroImage
+- **Fecha de publicación:** 2026-12-16
+- **Autores:** Simon Graf, Walter A Wohlgemuth, Andreas Deistung
+- **DOI:** [10.1016/j.neuroimage.2026.122403](https://doi.org/10.1016/j.neuroimage.2026.122403)
+- **PubMed ID:** [43198805](https://pubmed.ncbi.nlm.nih.gov/43198805/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43198805/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
