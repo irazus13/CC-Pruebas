@@ -1,0 +1,25 @@
+---
+title: "Latent Trajectory Dynamics in Recurrent Graph Embeddings of Fast Healthcare Interoperability Resources-Based Oncology Records: Controlled Representation Analysis."
+description: "Electronic health records (EHRs) contain longitudinal clinical histories, but movement in learned latent patient representations is difficult to interpret. A large latent step may reflect documented clinical change, documentation volu..."
+date: "2026-12-18"
+category: "investigacion"
+pubmedId: "43211186"
+author: "Mikel Bahn, Bahadir Eryilmaz, Bohao Chu et al."
+tags: ["Fast Healthcare Interoperability Resources", "clinical coding", "electronic health records", "graph neural networks", "interpretable machine learning"]
+---
+
+## Resumen
+
+**BACKGROUND:** Electronic health records (EHRs) contain longitudinal clinical histories, but movement in learned latent patient representations is difficult to interpret. A large latent step may reflect documented clinical change, documentation volume, patient identity, model architecture, or recurrent temporal structure. **OBJECTIVE:** This study aimed to determine what encounter-to-encounter movement represents in recurrent graph embeddings learned from Fast Healthcare Interoperability Resources (FHIR)-based patient graphs, separating semantic alignment with documented clinical content, recurrent temporal structure, and prior-sensitive static geometry. **METHODS:** We analyzed a retrospective single-institution melanoma cohort from a German university hospital. Patient histories were represented as FHIR-based longitudinal graphs with encounter nodes connected to ICD-10-GM (International Statistical Classification of Diseases, Tenth Revision, German Modification) diagnosis codes, OPS (Operationen- und Prozedurenschl&#xfc;ssel) procedure codes, and encounter-type tokens. A graph neural variational autoencoder with graph attention message passing and a recurrent encounter module produced 256-dimensional patient-state trajectories. We analyzed 51,538 encounter states from 2990 patients (48,548 consecutive transitions). For each transition, we measured update magnitude, code-set Jaccard distance, persistence, postupdate direction, and Lyapunov-style divergence. We compared the trained encoder with 5 untrained encoders and with global and within-patient temporal shuffles under identical update-size conditioning, used patient-level bootstrap inference, evaluated held-out patients, and tested component attribution with separately trained matched controls. **RESULTS:** The latent point cloud showed low-dimensional, regime-like phase-space organization, but controls classified intrinsic dimensionality, silhouette structure, and dwell-like occupancy as prior-sensitive. Code-set Jaccard distance correlated with update magnitude (Spearman &#x3c1;=0.278, 95% CI 0.262-0.295; untrained encoders &#x3c1;=0.023) and was the strongest independent predictor in a standardized attribution model (&#x3b2;=0.229, 95% CI 0.208-0.251), also after adjustment for interencounter interval and calendar year. Large updates were not documentation-density artifacts: they had fewer target codes than small updates but higher code-set dissimilarity (0.632 vs 0.561). Generic encounter-class change was not enriched among large updates (0.306 vs 0.309; odds ratio [OR] 0.99, 95% CI 0.91-1.07). On the recurrent state, persistence of displacement after large updates (Cohen d=1.01) and Lyapunov-style divergence (&#x3bb;=0.100) exceeded both untrained encoders (d=0.35; &#x3bb;=0.071) and within-patient shuffles (d=0.49; &#x3bb;=0.000), also in held-out patients, whereas postupdate reorientation was largely explained by update-size conditioning. Matched component controls showed that removing recurrent history preserved Jaccard-step calibration but reduced persistence, and an unordered bag-of-codes model reproduced the calibration. **CONCLUSIONS:** Recurrent FHIR graph embeddings are best interpreted through patient-state updates rather than static latent regimes. Encounter content calibrates how far the latent state moves, whereas ordered recurrent history shapes how long the resulting displacement persists over subsequent encounters. Static clusters and dwell-like occupancy are not validated clinical regimes. Instead, latent states encode learned, content-calibrated, and temporally persistent dynamics of coded documentation. Their clinical interpretation requires identically conditioned controls and validation against independently ascertained clinical events.
+
+## Información del artículo
+
+- **Revista:** JMIR AI
+- **Fecha de publicación:** 2026-12-18
+- **Autores:** Mikel Bahn, Bahadir Eryilmaz, Bohao Chu, Kilian Elfert, Katarzyna Borys
+- **DOI:** [10.2196/108742](https://doi.org/10.2196/108742)
+- **PubMed ID:** [43211186](https://pubmed.ncbi.nlm.nih.gov/43211186/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43211186/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
