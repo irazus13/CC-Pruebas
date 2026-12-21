@@ -1,0 +1,25 @@
+---
+title: "Accuracy does not certify mechanism: a randomized-prior control for interpretable drug response models."
+description: "Interpretable drug response models are often judged by how well their attention recovers known pharmacology, yet a model supplied with target annotations may reproduce them without using them for prediction. We introduce a control that distinguishes ..."
+date: "2026-11-02"
+category: "ia-medicina"
+pubmedId: "43217788"
+author: "Hyun Woo Yang, Bilal Ahmad Mir, Seung Won Lee"
+tags: ["drug response prediction", "drug&#x2013;target&#x2013;pathway prior", "explanation faithfulness", "mechanistic interpretability", "randomized-prior control"]
+---
+
+## Resumen
+
+Interpretable drug response models are often judged by how well their attention recovers known pharmacology, yet a model supplied with target annotations may reproduce them without using them for prediction. We introduce a control that distinguishes these cases. HDCA-Net (Hierarchical Drug-Cell Cross-Alignment Network) encodes a curated drug-target-pathway chain in its attention layers, so prediction and mechanistic explanation share one forward pass. Trained on 342 000 drug-cell pairs spanning 542 drugs and 718 cell lines, it matched the strongest published baseline in pooled cross-study Pearson correlation coefficient (PCC) on two external panels (0.771 and 0.758). The baseline performed better on the stricter within-drug metric, so mechanism encoding preserved predictive performance without improving interaction-focused accuracy. In single-factor ablations, the gene branch recovered the expected mechanism for 49.0% of probe drugs under direct-target masks, 15.6% under a broad mask, and 0% without a mask. Count-matched randomized targets reduced recovery on a 144-compound database panel from 44.1% to 1.7%, randomizing the remaining priors produced no further reduction, and accuracy varied by at most 0.014 PCC across all randomization arms. Sparse mask variants were statistically equivalent to the reference within an exploratory, post hoc &#xa0;$\pm 0.01$ PCC margin. Because 93% of the genes defining correct recovery were also present in the supplied mask, this read-out measures faithful propagation of an encoded annotation, not de novo discovery. Predictive accuracy and mechanistic fidelity therefore require separate evaluation, and mask-content controls should accompany the validation of interpretable drug response models.
+
+## Información del artículo
+
+- **Revista:** Briefings in bioinformatics
+- **Fecha de publicación:** 2026-11-02
+- **Autores:** Hyun Woo Yang, Bilal Ahmad Mir, Seung Won Lee
+- **DOI:** [10.1093/bib/bbag699](https://doi.org/10.1093/bib/bbag699)
+- **PubMed ID:** [43217788](https://pubmed.ncbi.nlm.nih.gov/43217788/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43217788/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
