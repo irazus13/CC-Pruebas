@@ -1,0 +1,25 @@
+---
+title: "TearSense: Rotator Cuff Retear Predictor Using a Meta-Ensemble Machine Learning Architecture on 2,369 Cases."
+description: "Arthroscopic rotator cuff repairs (RCR) are a common procedure, especially amongst the aging population. However, retears remain a frequent complication following surgery and contribute to unsatisfactory outcomes and higher re-operati..."
+date: "2026-12-21"
+category: "investigacion"
+pubmedId: "43223341"
+author: "Eric Changbean Kang, Victor Chen, Jessica Han et al."
+tags: ["Artificial Intelligence", "Machine Learning", "Predictive Modelling", "Re-tear", "Rotator Cuff Repair"]
+---
+
+## Resumen
+
+**BACKGROUND:** Arthroscopic rotator cuff repairs (RCR) are a common procedure, especially amongst the aging population. However, retears remain a frequent complication following surgery and contribute to unsatisfactory outcomes and higher re-operation rates. Prediction of retear risk may better guide decision making. This study aimed to develop and validate a machine-learning tool for estimating retear probability. **METHODS:** A prospective cohort of 2,766 adult patients who underwent primary arthroscopic rotator cuff repair by a single surgeon between March 2005 and September 2024 was assembled. Patients with previous rotator cuff repairs, incomplete repairs, irreparable tears, associated fractures, or severe glenohumeral arthritis were excluded, yielding a final cohort of 2,369 patients, split 8:2 into training (n = 1,895) and hold-out test (n = 474) sets. A double-layer meta-ensemble was developed using Categorical Boosting (CB), eXtreme Gradient Boosting (XGB), Random Forest (RF), and Light Gradient Boosting Machine (LGBM) as first-layer base learners. The meta-ensemble model was trained utilizing the predictive outputs generated from out-of-fold predictions from all four base learners, thereby mitigating data leakage. Feature engineering technique and feature expansion technique were utilized to increase the feature space, allowing the models to better capture non-linear relationships. Hyperparameters for all the models were rigorously optimised using the Optuna framework with stratified cross-validation. The meta-ensemble model was benchmarked against conventional logistic regression and individual machine-learning models. **RESULTS:** Of the 2,369 patients, 284 had a retear diagnosed via ultrasound at the six-month follow up. Discrimination did not differ significantly among the models: the area under the receiver operating characteristic curve (AUROC) was 0.810 for CB (Brier = 0.106), 0.739 for XGB (Brier = 0.107), 0.763 for LGBM (Brier = 0.101), 0.802 for RF (Brier = 0.109), 0.809 for the meta-ensemble, and 0.790 for logistic regression. TearSense had the lowest reported Brier score (0.085) and a calibration slope of 1.028 (ideal, 1). SHapley Additive exPlanations (SHAP) analysis of the TearSense model yielded the features with strongest predictive value, which are as follows: insurance type, tear fullness (partial vs full), patient age, and anterior-posterior tear size. **CONCLUSIONS:** TearSense predicted structural retear at 6 months after arthroscopic rotator cuff repair with good discrimination (AUROC 0.809), which did not differ significantly from CatBoost, random forest or logistic regression. Its principal value lay in producing well-calibrated risk estimates (lowest Brier score, 0.085; calibration slope, 1.03) from routinely available data, without requiring advanced imaging.
+
+## Información del artículo
+
+- **Revista:** Journal of shoulder and elbow surgery
+- **Fecha de publicación:** 2026-12-21
+- **Autores:** Eric Changbean Kang, Victor Chen, Jessica Han, Anthony Hwang, Ali Ashrafy
+- **DOI:** [10.1016/j.jse.2026.12.024](https://doi.org/10.1016/j.jse.2026.12.024)
+- **PubMed ID:** [43223341](https://pubmed.ncbi.nlm.nih.gov/43223341/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43223341/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
