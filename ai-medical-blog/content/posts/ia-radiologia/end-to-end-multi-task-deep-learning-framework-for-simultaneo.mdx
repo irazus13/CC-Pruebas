@@ -1,0 +1,25 @@
+---
+title: "End-to-end multi-task deep learning framework for simultaneous pulmonary tuberculosis detection, radiographic severity staging, and automated lung field segmentation from chest X-ray images."
+description: "The primary goal of this research was to engineer and validate TB-MultiTaskNet, a holistic deep learning architecture designed to streamline the tuberculosis diagnostic workflow. Unlike traditional single-output models, this framework ..."
+date: "2027-04-01"
+category: "ia-radiologia"
+pubmedId: "43228489"
+author: "Dewanand Meshram, Baliram Sambhaji Gayal, Satish S Banait et al."
+tags: ["Chest X-ray", "Lung segmentation", "Multi-task learning", "Severity staging", "Tuberculosis"]
+---
+
+## Resumen
+
+**OBJECTIVE:** The primary goal of this research was to engineer and validate TB-MultiTaskNet, a holistic deep learning architecture designed to streamline the tuberculosis diagnostic workflow. Unlike traditional single-output models, this framework provides a three-fold clinical assessment-detecting the presence of TB, grading its radiographic severity and precisely segmenting lung boundaries-within a single computational pass. **METHODS:** The system utilizes a shared DenseNet-121 feature extractor coupled with task-specific Attention Gates (AG), which prioritize critical spatial information for each unique diagnostic objective. We addressed the challenge of multi-objective optimisation through dynamic uncertainty-based loss weighting. The severity staging component employs CORAL ordinal regression to reflect the biological progression of the disease, while the segmentation module utilizes Atrous Spatial Pyramid Pooling (ASPP) for robust boundary delineation. The model was trained and rigorously tested on an expansive dataset comprising 12,000 chest X-ray images. **RESULTS:** On an internally held-out test split of the pooled dataset, TB-MultiTaskNet achieved strong performance across all three tasks: an AUC of 0.976 for detection, a Quadratic Weighted Kappa of 0.903 for severity classification and a Dice score of 0.958 for lung segmentation. With an average inference latency of just 35&#x202f;ms per image, the framework is well suited to high-throughput screening workflows. These figures reflect internal validation on data drawn from the same source pool used for training; independent external validation has not yet been performed (see Section 6.4, Limitations). **CONCLUSION:** By consolidating multiple diagnostic tasks into a unified pipeline, TB-MultiTaskNet offers a more efficient computational approach to CAD for pulmonary TB than running separate single-task systems. Subject to external validation and prospective clinical evaluation, the framework may have value as a triage aid in resource-constrained settings, helping prioritize cases for confirmatory testing and providing an objective, reproducible measure of radiographic extent that complements, rather than replaces, clinical and microbiological assessment.
+
+## Información del artículo
+
+- **Revista:** The Indian journal of tuberculosis
+- **Fecha de publicación:** 2027-04-01
+- **Autores:** Dewanand Meshram, Baliram Sambhaji Gayal, Satish S Banait, Ranjit M Gawande, Archana S Banait
+- **DOI:** [10.1016/j.ijtb.2026.07.037](https://doi.org/10.1016/j.ijtb.2026.07.037)
+- **PubMed ID:** [43228489](https://pubmed.ncbi.nlm.nih.gov/43228489/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43228489/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
