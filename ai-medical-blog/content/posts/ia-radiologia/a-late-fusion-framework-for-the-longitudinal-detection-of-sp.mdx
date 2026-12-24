@@ -1,0 +1,25 @@
+---
+title: "A Late-Fusion Framework for the Longitudinal Detection of Spinal Cord MS Lesions from Heterogeneous Combinations of MRI Sequences."
+description: "Detecting new multiple sclerosis (MS) lesions between consecutive spinal cord (SC) magnetic resonance imaging (MRI) examinations is challenging, particularly when the availability of MRI sequences varies between examinations. We developed a framework..."
+date: "2026-12-14"
+category: "ia-radiologia"
+pubmedId: "43238328"
+author: "Louis Pad&#xe9;, Ricky Walsh, Burhan Rashid Hussein et al."
+tags: ["lesion segmentation", "longitudinal segmentation", "magnetic resonance imaging", "multiple sclerosis", "spinal cord"]
+---
+
+## Resumen
+
+Detecting new multiple sclerosis (MS) lesions between consecutive spinal cord (SC) magnetic resonance imaging (MRI) examinations is challenging, particularly when the availability of MRI sequences varies between examinations. We developed a framework for detecting new SC MS lesions using longitudinal T2-weighted (T2w) and short-tau inversion recovery (STIR) MRI. Four pair-wise classifiers, trained on each possible baseline-follow-up sequence pair, enable different combinations of these sequences to be processed at inference without requiring a separate model for each sequence-availability pattern. On the cross-validation dataset (N = 63), using an intersection over union (IoU) threshold of 10% to define lesion detection, the method achieved a free-response receiver operating characteristic (FROC) score of 0.81, with lesion-wise sensitivities of 71.5% and 92.7% at 0.5 and 2.0 false positives per image (FPPI), respectively. On the independent evaluation dataset (N = 44), the FROC score was 0.73, with sensitivities of 60.5% and 81.6%, respectively. The method generates lesion candidates independently of baseline sequence availability and combines predictions from classifiers trained on available longitudinal sequence pairs. This enables the framework to accommodate different combinations of MRI sequences. Feature-based classification outperformed conventional lesion-overlap approaches, while fusion of all available classifiers achieved competitive performance without prior selection of available sequences.
+
+## Información del artículo
+
+- **Revista:** Journal of imaging
+- **Fecha de publicación:** 2026-12-14
+- **Autores:** Louis Pad&#xe9;, Ricky Walsh, Burhan Rashid Hussein, Anne Kerbrat, Benoit Comb&#xe8;s
+- **DOI:** [10.3390/jimaging12120645](https://doi.org/10.3390/jimaging12120645)
+- **PubMed ID:** [43238328](https://pubmed.ncbi.nlm.nih.gov/43238328/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43238328/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
