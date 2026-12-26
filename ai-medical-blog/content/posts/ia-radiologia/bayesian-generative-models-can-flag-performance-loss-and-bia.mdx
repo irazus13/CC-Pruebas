@@ -1,0 +1,25 @@
+---
+title: "Bayesian generative models can flag performance loss and bias in medical imaging."
+description: "Generative models are popular for medical imaging tasks such as anomaly detection, feature extraction, data visualization, or image generation. Since they are parameterized by deep learning models, they are often sensitive to distribution shifts and ..."
+date: "2026-12-25"
+category: "ia-radiologia"
+pubmedId: "43241646"
+author: "Miguel L&#xf3;pez-P&#xe9;rez, Marco Miani, Valery Naranjo et al."
+tags: ["Fairness", "Generative models", "Histopathology", "Skin images", "Uncertainty quantification"]
+---
+
+## Resumen
+
+Generative models are popular for medical imaging tasks such as anomaly detection, feature extraction, data visualization, or image generation. Since they are parameterized by deep learning models, they are often sensitive to distribution shifts and unreliable when applied to out-of-distribution data, creating a risk of, e.g. underrepresentation bias. This behavior can be flagged using uncertainty quantification methods for generative models, but their availability remains limited. We propose SLUG: a new epistemic uncertainty score for VAEs that combines recent advances in Laplace approximations with stochastic trace estimators to scale gracefully with image dimensionality. We show that our uncertainty score correlates strongly with reconstruction error and reliably flags underrepresentation bias, where the encoder variance and MC-dropout fail. We compare our method against five baselines spanning a range of posterior approximations, from MC-dropout to deep ensembles, and find that SLUG achieves competitive performance to detect performance loss, while requiring orders of magnitude less storage. We further validate SLUG on modern VAE-based architectures, applying it to the pretrained Stable Diffusion autoencoder and the decoder of a trained latent diffusion model. We empirically demonstrate its real-world utility for dermatological tasks by enabling the detection of racial bias in clinical skin image datasets and center bias in dermatopathological datasets.
+
+## Información del artículo
+
+- **Revista:** Medical image analysis
+- **Fecha de publicación:** 2026-12-25
+- **Autores:** Miguel L&#xf3;pez-P&#xe9;rez, Marco Miani, Valery Naranjo, S&#xf8;ren Hauberg, Aasa Feragen
+- **DOI:** [10.1016/j.media.2026.104441](https://doi.org/10.1016/j.media.2026.104441)
+- **PubMed ID:** [43241646](https://pubmed.ncbi.nlm.nih.gov/43241646/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43241646/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
