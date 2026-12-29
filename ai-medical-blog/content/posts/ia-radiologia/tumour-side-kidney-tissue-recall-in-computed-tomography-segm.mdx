@@ -1,0 +1,25 @@
+---
+title: "Tumour-side kidney tissue recall in computed tomography segmentation: sensitivity to inference localisation, class scoring, and reference annotation."
+description: "Computed tomography (CT) kidney volumes support estimates of split renal function and nephrectomy planning. Cohort-average overlap does not show whether segmentation performance differs between kidneys. We quantified the within-patien..."
+date: "2026-01-01"
+category: "ia-radiologia"
+pubmedId: "43249601"
+author: "Xiaojing Chen, Zhipeng Sun, Jinghui Chen et al."
+tags: ["computed tomography", "deep learning", "kidney segmentation", "reference standard", "renal cell carcinoma"]
+---
+
+## Resumen
+
+**BACKGROUND:** Computed tomography (CT) kidney volumes support estimates of split renal function and nephrectomy planning. Cohort-average overlap does not show whether segmentation performance differs between kidneys. We quantified the within-patient recall gap, its sensitivity to evaluation choices, and its association with volume error. **METHODS:** In this retrospective study, a binary SegResNet deep-learning model (b0), trained on 882 public CT scans, was evaluated in 361 KiTS23 development, 86 internal-holdout, and 85 external patients from the renal cell carcinoma artificial intelligence dataset for medical imaging research (RCC-AID). After reviewing the development and external results, we changed the primary endpoint from the label-1 Dice gap to the within-patient recall gap for reference kidney tissue (contralateral minus affected). Local records place this change before the recorded b0 internal-holdout read. First access could not be independently verified, so we treated all analyses as exploratory. We varied inference localisation, decomposed fixed tumour-aware nnU-Net (Ref B) predictions by class, re-scored them against constituent reference annotations, and assessed volume agreement. Confidence intervals (CIs) were estimated by patient-level bootstrap resampling. **RESULTS:** With reference-cropped inference, mean b0 gaps in the development, holdout, and external cohorts were 4.67 percentage points (pp; 95% CI 3.35-6.01), 4.67 pp (2.25-7.51), and 5.13 pp (2.30-8.49). Original-endpoint (Dice) gaps were 13.29, 11.65, and 16.27 pp. Full-image inference increased the development b0 gap by 4.35 pp (3.25-5.53), vs. 0.43 and 0.01 pp for the two nnU-Net pipelines. For fixed Ref B predictions, the kidney-class gap of 4.13 pp became 1.36 pp under any-foreground scoring; kidney-to-tumour reassignment contributed 2.77 pp (2.18-3.41). Externally, the tumour component did not clearly exceed the background component. In 219 development patients with constituent annotations, the Ref B gap was 4.60-5.00 pp across these annotations and 4.62 pp against the released label. Affected-kidney volume error averaged +0.50&#x2005;mL (-2.00 to 3.06) in development and -14.91&#x2005;mL (-20.48 to -10.00) externally; development 95% limits of agreement were -46.6 to 47.6&#x2005;mL. **CONCLUSIONS:** Recall of reference kidney tissue was lower on the tumour-bearing side on average in the evaluated pipelines. A substantial localisation effect was observed only for b0. Class scoring changed the Ref B gap, which persisted across the available annotations. Recall gaps did not directly determine mean volume bias. Renal-volumetry validation should report paired side-specific performance, inference and scoring protocols, reference sensitivity, and volume agreement.
+
+## Información del artículo
+
+- **Revista:** Frontiers in medicine
+- **Fecha de publicación:** 2026-01-01
+- **Autores:** Xiaojing Chen, Zhipeng Sun, Jinghui Chen, Tao Yang, Yu Qiu
+- **DOI:** [10.3389/fmed.2026.2003101](https://doi.org/10.3389/fmed.2026.2003101)
+- **PubMed ID:** [43249601](https://pubmed.ncbi.nlm.nih.gov/43249601/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43249601/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
