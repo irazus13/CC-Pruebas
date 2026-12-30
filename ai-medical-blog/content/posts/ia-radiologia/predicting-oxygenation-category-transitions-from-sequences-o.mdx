@@ -1,0 +1,25 @@
+---
+title: "Predicting Oxygenation Category Transitions From Sequences of Chest X-Rays in Mechanically Ventilated Patients: Radiomics Feature Analysis With Interpretable Machine Learning."
+description: "AI applications in chest X-rays focus predominantly on qualitative diagnostic tasks such as detecting pneumothorax or pneumonia, while quantitative extraction of physiological parameters from these images remains underexplored. Tracki..."
+date: "2026-12-29"
+category: "ia-radiologia"
+pubmedId: "43253225"
+author: "Christine Kang, Tae-Hoon Lee, Geonhee Lee et al."
+tags: ["chest X-ray", "intensive care", "machine learning", "oxygenation", "radiomics"]
+---
+
+## Resumen
+
+**BACKGROUND:** AI applications in chest X-rays focus predominantly on qualitative diagnostic tasks such as detecting pneumothorax or pneumonia, while quantitative extraction of physiological parameters from these images remains underexplored. Tracking oxygenation status from serial chest X-rays could support ventilator management and early detection of respiratory deterioration in mechanically ventilated patients, but existing deep learning approaches lack the interpretability needed for bedside adoption. **OBJECTIVE:** We aimed to determine whether radiomics features extracted from sequences of supine chest X-rays could predict clinically meaningful transitions in oxygenation category among mechanically ventilated intensive care unit (ICU) patients and to identify which features and lung regions contributed most to the predictions. **METHODS:** This retrospective single-center study included mechanically ventilated patients with ICU stays exceeding 48 hours at Seoul National University Hospital (January 2009 to December 2022). Supine anteroposterior chest X-rays were paired with partial pressure of oxygen/fraction of inspired oxygen (PF) ratio values obtained within 24 hours before image acquisition. Lung fields were segmented using a rib segmentation pipeline based on UNet++ and subdivided using 3 anatomical partitioning strategies (radiographic assessment of lung edema [RALE], Brixia score, and equitripartition). Radiomics texture features were extracted from each zone. Temporal delta features were computed as pairwise differences between the earlier and later X-rays of within-patient image pairs. An extra-trees classifier was trained to predict 2-category PF ratio transitions based on the Berlin definition of acute respiratory distress syndrome. Data were split at the patient level into training (80%) and test (20%) sets, with internal 10-fold cross-validation applied within the training set for hyperparameter optimization. LightGBM and random forest classifiers served as comparators. **RESULTS:** Overall, 475 patients were included, contributing 3671 X-rays; after excluding pairs without available radiomics features, 3200 image pairs (215 patients) were analyzed. Under the RALE partitioning scheme, the extra-trees model with the combined feature set (initial, follow-up, and delta features) achieved an area under the receiver operating characteristic curve (AUC) of 0.768 (95% CI 0.606-0.866), higher than LightGBM (AUC 0.728) or random forest (AUC 0.759). Delta features used in isolation performed comparably to static features from individual X-rays (AUC 0.740 vs 0.749). RALE and Brixia score partitioning achieved nearly identical AUCs (0.768 and 0.767), while equitripartition yielded near-chance performance. Shapley additive explanations analysis identified the change in upper lung zone entropy as the strongest predictor of oxygenation transitions. **CONCLUSIONS:** Radiomics features from sequences of chest X-rays predicted 2-category PF ratio transitions with moderate discrimination. Temporal delta features carried predictive weight comparable to static image features, and anatomically informed lung partitioning showed higher discrimination than arbitrary spatial division. The transparent nature of the radiomics features, particularly upper-zone entropy, provides a clinically interpretable basis for predictions that prior deep learning approaches have not offered. External validation is needed before clinical application.
+
+## Información del artículo
+
+- **Revista:** JMIR medical informatics
+- **Fecha de publicación:** 2026-12-29
+- **Autores:** Christine Kang, Tae-Hoon Lee, Geonhee Lee, Ho-Geol Ryu, Young-Gon Kim
+- **DOI:** [10.2196/107425](https://doi.org/10.2196/107425)
+- **PubMed ID:** [43253225](https://pubmed.ncbi.nlm.nih.gov/43253225/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43253225/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
