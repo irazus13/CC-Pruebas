@@ -1,0 +1,25 @@
+---
+title: "Real-time liver localization on non-coplanar stereoscopic X-rays using deep learning."
+description: "In modern radiotherapy, real-time X-ray fluoroscopy could allow accurate dose delivery based on time-resolved tumor motion monitoring. Poor soft-tissue contrast in the abdomen, however, makes markerless tracking for hepati..."
+date: "2027-01-01"
+category: "ia-radiologia"
+pubmedId: "43264906"
+author: "Domagoj Radonic, Tom Julius Bl&#xf6;cker, Lili Huang et al."
+tags: ["Deep learning", "Image-guided radiotherapy", "Liver cancer", "Real-time markerless localization", "Segmentation"]
+---
+
+## Resumen
+
+**BACKGROUND AND PURPOSE:** In modern radiotherapy, real-time X-ray fluoroscopy could allow accurate dose delivery based on time-resolved tumor motion monitoring. Poor soft-tissue contrast in the abdomen, however, makes markerless tracking for hepatic lesions challenging. This study examined different deep-learning methods for real-time markerless liver localization on stereoscopic X-ray images in non-coplanar imaging geometries. **MATERIALS AND METHODS:** A retrospective dataset of abdominal planning CT and 4DCT scans (383/25/32 for training/validation/testing) was used to generate a dataset of simulated non-coplanar radiographs (DRRs), including ground-truth liver segmentations. Frameworks incorporating planning CTs into segmentation pipelines were developed for transformer-based registration (TransMorph), semantic segmentation (nnU-Net) and a zero-shot promptable foundation (SAM2) model. Segmentations were evaluated against ground-truths using Hausdorff distance ( HD 95 ), Euclidean center distance (ECD), and 3D centroid triangulation error ( CTE 3D ) derived from 2D centroids. An independent test set of real X-rays (1 phantom and 1 patient) was used to test domain transfer ability of the methods. **RESULTS:** TransMorph and nnU-Net ( HD 95 = 6 mm; ECD = 1.7 mm; CTE 3D &#x2248; 4 mm) consistently outperformed SAM2 ( HD 95 = 9 mm; ECD = 2.3 mm; CTE 3D = 5 mm) on the DRR test dataset. When applied to X-rays, nnU-Net performed well ( HD 95 = 5 mm; ECD = 1.5 mm) and SAM2 segmentation performance was improved ( HD 95 = 4 mm; ECD = 0.8 mm). All frameworks achieved runtimes facilitating real-time applications (nnU-Net: 20 ms; TransMorph: 36 ms; SAM2: 235 ms). **CONCLUSIONS:** Real-time application of DL-models for liver localization in non-coplanar fluoroscopic systems was shown to be feasible both with in-house trained and zero-shot models, when incorporating planning CT information into segmentation pipelines.
+
+## Información del artículo
+
+- **Revista:** Physics and imaging in radiation oncology
+- **Fecha de publicación:** 2027-01-01
+- **Autores:** Domagoj Radonic, Tom Julius Bl&#xf6;cker, Lili Huang, Kajetan Berlinger, Philipp Freislederer
+- **DOI:** [10.1016/j.phro.2026.101151](https://doi.org/10.1016/j.phro.2026.101151)
+- **PubMed ID:** [43264906](https://pubmed.ncbi.nlm.nih.gov/43264906/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43264906/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
