@@ -1,0 +1,25 @@
+---
+title: "Bayesian spatial survival modelling with a machine learning risk index: a two-stage method for time to clinical improvement in tuberculosis."
+description: "Bayesian spatial survival models usually rely on a linear predictor, while machine-learning survival models ignore spatial dependence and give no posterior uncertainty for covariate effects. This article describes a two-stage method that links the tw..."
+date: "2027-06-01"
+category: "ia-medicina"
+pubmedId: "43265188"
+author: "Nur Mahmudah, Midya Yulia Amreta, Muhammad Fahmuddin Sudding"
+tags: ["Accelerated failure time", "Conditional autoregressive model", "Cross-fitting", "Dagum distribution", "Markov Chain Monte Carlo"]
+---
+
+## Resumen
+
+Bayesian spatial survival models usually rely on a linear predictor, while machine-learning survival models ignore spatial dependence and give no posterior uncertainty for covariate effects. This article describes a two-stage method that links the two. In Stage 1, a random survival forest (RSF) summarises admission-time predictors into a risk index, using cross-fitting so that no patient's index comes from a forest trained on that patient. In Stage 2, the index enters the log scale of a three-parameter Dagum accelerated failure time model with a proper conditional autoregressive (CAR) district effect, fitted by the No-U-Turn Sampler. The method was applied to 223 tuberculosis inpatients from 20 districts of Tuban Regency, Indonesia, with discharge with clinical improvement as the event and death or discharge without improvement as competing events. Over 50 repeated training-test splits of the complete procedure, the Bayesian models did not discriminate better than the RSF alone (median held-out C-index 0.62 for the RSF and 0.59 for the full model), and the district term improved neither held-out nor leave-one-out predictive accuracy. The Dagum model fitted the length-of-stay distribution and outperformed a Weibull model, but could not be distinguished from log-logistic and lognormal models. In simulations on the same map, the CAR term detected a district effect of moderate size in 76% of replicates when the index was known and in 64% when the complete procedure was simulated. The method is suited to estimating time ratios, survival probabilities and district effects with their uncertainty, rather than to improving prediction.&#x2022;A cross-fitted random survival forest index enters the scale of a Bayesian Dagum accelerated failure time model with a proper CAR district effect.&#x2022;The complete two-stage procedure is validated on repeated held-out splits and in simulations that include a misspecified scenario.&#x2022;Patients who die or leave hospital without improving are handled as competing events through cause-specific models and cumulative incidence.
+
+## Información del artículo
+
+- **Revista:** MethodsX
+- **Fecha de publicación:** 2027-06-01
+- **Autores:** Nur Mahmudah, Midya Yulia Amreta, Muhammad Fahmuddin Sudding
+- **DOI:** [10.1016/j.mex.2026.104324](https://doi.org/10.1016/j.mex.2026.104324)
+- **PubMed ID:** [43265188](https://pubmed.ncbi.nlm.nih.gov/43265188/)
+
+## Referencias
+
+Este artículo fue obtenido automáticamente desde [PubMed](https://pubmed.ncbi.nlm.nih.gov/43265188/), la base de datos de literatura biomédica del National Center for Biotechnology Information (NCBI).
